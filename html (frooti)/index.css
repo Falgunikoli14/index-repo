@@ -1,0 +1,61 @@
+*{
+    background-color:rgb(241, 241, 227);
+}
+
+        .container{
+        background-color: beige; 
+    }
+    h1,p{
+        color: #5E376D ;
+        font-size: 50px;
+    }
+    .first{
+        background-color: #D3BBDD;
+        box-shadow:0px 0px 20px #391647;
+        padding: 30px;
+        width: 300px ;
+        height:auto;
+        border-radius: 20px;
+        
+        animation: motion 5s ease-in-out infinite;
+    }
+    .second{
+        background-color: #D3BBDD;
+        box-shadow:0px 0px 20px #391647;
+        padding: 30px;
+        width: 300px;
+        height:auto;
+        border-radius: 20px;
+    }
+    .third{
+        background-color: #D3BBDD;
+        box-shadow:0px 0px 20px #391647;
+        padding: 30px;
+        width: 300px;
+        height: auto;
+        border-radius: 20px;
+    }
+    div h1,p,nav{
+        background-color: #D3BBDD;
+        font-size: 20px;
+    }
+    label{
+        background-color: #D3BBDD;
+        font-size: 20px;
+    }
+    @keyframes motion {
+      0%  {
+        background-position:0% 50%;
+    }
+}
+
+    @keyframes motion {
+    50% {
+        background-position: 100% 50%;
+      }
+    }
+    @keyframes motion {
+        100% {
+            background-position: 0% 50%;
+        }
+    }
